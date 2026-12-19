@@ -153,7 +153,7 @@
   "fail": 0
  },
  "https://hwapi.yntv.net/ew265l/z1z6s5.m3u8": {
-  "fail": 33
+  "fail": 34
  },
  "http://play1-qk.nmtv.cn/live/1769652018126032.m3u8": {
   "fail": 0
@@ -885,7 +885,7 @@
   "fail": 0
  },
  "http://222.169.85.8:9901/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0": {
-  "fail": 0
+  "fail": 1
  },
  "http://120.198.95.220:9901/tsfile/live/1018_1.m3u8?key=txiptv&playlive=1&down=1": {
   "fail": 0
@@ -1863,7 +1863,7 @@
   "fail": 0
  },
  "http://112.123.243.37:50085/tsfile/live/0112_1.m3u8?key=txiptv&playlive=0&authid=0": {
-  "fail": 0
+  "fail": 1
  },
  "http://218.13.170.98:9901/tsfile/live/0115_1.m3u8": {
   "fail": 0
@@ -1899,7 +1899,7 @@
   "fail": 0
  },
  "http://120.237.39.10:9901/tsfile/live/1065_1.m3u8?key=txiptv&playlive=1&down=1": {
-  "fail": 0
+  "fail": 1
  },
  "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jlwshd": {
   "fail": 0
@@ -1914,7 +1914,7 @@
   "fail": 0
  },
  "http://120.237.39.10:9901/tsfile/live/1060_1.m3u8?key=txiptv&playlive=1&down=1": {
-  "fail": 0
+  "fail": 1
  },
  "http://183.223.157.33:9901/tsfile/live/0123_1.m3u8?key=txiptv&playlive=1&authid=0": {
   "fail": 0
@@ -1932,7 +1932,7 @@
   "fail": 0
  },
  "http://120.237.39.10:9901/tsfile/live/1067_1.m3u8?key=txiptv&playlive=1&down=1": {
-  "fail": 0
+  "fail": 1
  },
  "http://222.71.55.147:9901/tsfile/live/0112_1.m3u8?key=txiptv&playlive=0&authid=0": {
   "fail": 1
@@ -2064,7 +2064,7 @@
   "fail": 0
  },
  "http://120.237.39.10:9901/tsfile/live/1064_1.m3u8?key=txiptv&playlive=1&down=1": {
-  "fail": 0
+  "fail": 1
  },
  "http://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=41b3dcff67fcd7055f90b299d449cf9b&wsTime=1793822603": {
   "fail": 1
@@ -2307,7 +2307,7 @@
   "fail": 0
  },
  "http://112.123.243.37:50085/tsfile/live/0117_1.m3u8?key=txiptv&playlive=0&authid=0": {
-  "fail": 0
+  "fail": 1
  },
  "http://153.0.171.163:9901/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0": {
   "fail": 0
@@ -3216,7 +3216,7 @@
   "fail": 1
  },
  "http://112.123.243.37:50085/tsfile/live/0124_1.m3u8?key=txiptv&playlive=0&authid=0": {
-  "fail": 0
+  "fail": 1
  },
  "http://119.129.172.144:9901/tsfile/live/0107_1.m3u8?key=txiptv&playlive=1&authid=0": {
   "fail": 1
@@ -3318,7 +3318,7 @@
   "fail": 0
  },
  "http://112.123.243.37:50085/tsfile/live/0004_1.m3u8?key=txiptv&playlive=0&authid=0": {
-  "fail": 0
+  "fail": 1
  },
  "http://153.0.171.163:9901/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0": {
   "fail": 0
@@ -3702,7 +3702,7 @@
   "fail": 0
  },
  "http://112.123.243.37:50085/tsfile/live/0002_1.m3u8?key=txiptv&playlive=0&authid=0": {
-  "fail": 0
+  "fail": 1
  },
  "http://173.208.212.130:8181/1080p/cctv2.m3u8": {
   "fail": 0
@@ -3804,7 +3804,7 @@
   "fail": 0
  },
  "http://112.123.243.37:50085/tsfile/live/0113_1.m3u8?key=txiptv&playlive=0&authid=0": {
-  "fail": 0
+  "fail": 1
  },
  "http://fuxin.yunjifei.top:999/tsfile/live/0115_1.m3u8?key=txiptv": {
   "fail": 0
@@ -3813,13 +3813,13 @@
   "fail": 0
  },
  "http://112.123.243.37:50085/tsfile/live/0127_1.m3u8?key=txiptv&playlive=0&authid=0": {
-  "fail": 0
+  "fail": 1
  },
  "http://fuxin.yunjifei.top:999/tsfile/live/0122_1.m3u8?key=txiptv": {
   "fail": 0
  },
  "http://112.123.243.37:50085/tsfile/live/0116_1.m3u8?key=txiptv&playlive=0&authid=0": {
-  "fail": 0
+  "fail": 1
  },
  "http://153.0.171.163:9901/tsfile/live/0116_1.m3u8?key=txiptv&playlive=1&authid=0": {
   "fail": 1
@@ -3828,13 +3828,13 @@
   "fail": 0
  },
  "http://112.123.243.37:50085/tsfile/live/0125_1.m3u8?key=txiptv&playlive=0&authid=0": {
-  "fail": 0
+  "fail": 1
  },
  "http://49.87.154.246:85/tsfile/live/0130_1.m3u8?key=txiptv": {
   "fail": 0
  },
  "http://112.123.243.37:50085/tsfile/live/0120_1.m3u8?key=txiptv&playlive=0&authid=0": {
-  "fail": 0
+  "fail": 1
  },
  "http://222.134.245.16:9901/tsfile/live/0118_1.m3u8?key=txiptv&playlive=1&authid=0": {
   "fail": 0
@@ -3843,13 +3843,13 @@
   "fail": 0
  },
  "http://112.123.243.37:50085/tsfile/live/0137_1.m3u8?key=txiptv&playlive=0&authid=0": {
-  "fail": 0
+  "fail": 1
  },
  "https://piccpndks.v.kcdnvip.com/audio/guangxi_2/index.m3u8": {
   "fail": 0
  },
  "http://112.123.243.37:50085/tsfile/live/0143_1.m3u8?key=txiptv&playlive=0&authid=0": {
-  "fail": 0
+  "fail": 1
  },
  "http://112.123.243.37:50085/tsfile/live/0017_1.m3u8?key=txiptv&playlive=0&authid=0": {
   "fail": 0
@@ -3858,7 +3858,7 @@
   "fail": 0
  },
  "http://112.123.243.37:50085/tsfile/live/0018_1.m3u8?key=txiptv&playlive=0&authid=0": {
-  "fail": 0
+  "fail": 1
  },
  "http://fuxin.yunjifei.top:999/tsfile/live/0117_1.m3u8?key=txiptv": {
   "fail": 0
@@ -3873,22 +3873,22 @@
   "fail": 0
  },
  "http://112.123.243.37:50085/tsfile/live/1001_1.m3u8?key=txiptv&playlive=0&authid=0": {
-  "fail": 0
+  "fail": 1
  },
  "http://112.123.243.37:50085/tsfile/live/1002_1.m3u8?key=txiptv&playlive=0&authid=0": {
-  "fail": 0
+  "fail": 1
  },
  "http://112.123.243.37:50085/tsfile/live/0123_1.m3u8?key=txiptv&playlive=0&authid=0": {
-  "fail": 0
+  "fail": 1
  },
  "http://112.123.243.37:50085/tsfile/live/0141_1.m3u8?key=txiptv&playlive=0&authid=0": {
-  "fail": 0
+  "fail": 1
  },
  "http://fuxin.yunjifei.top:999/tsfile/live/0111_1.m3u8?key=txiptv": {
   "fail": 0
  },
  "http://112.123.243.37:50085/tsfile/live/0130_2.m3u8?key=txiptv&playlive=0&authid=0": {
-  "fail": 0
+  "fail": 1
  },
  "http://112.123.243.37:50085/tsfile/live/0126_1.m3u8?key=txiptv&playlive=0&authid=0": {
   "fail": 1
@@ -4161,7 +4161,7 @@
   "fail": 0
  },
  "http://112.123.243.37:50085/tsfile/live/0014_1.m3u8?key=txiptv&playlive=0&authid=0": {
-  "fail": 0
+  "fail": 1
  },
  "http://101.66.194.29:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=0&authid=0": {
   "fail": 0
@@ -4353,7 +4353,7 @@
   "fail": 0
  },
  "http://112.123.243.37:50085/tsfile/live/0010_1.m3u8?key=txiptv&playlive=0&authid=0": {
-  "fail": 0
+  "fail": 1
  },
  "http://123.160.173.129:85/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0": {
   "fail": 2
@@ -5148,10 +5148,10 @@
   "fail": 0
  },
  "http://112.123.243.37:50085/tsfile/live/0008_1.m3u8?key=txiptv&playlive=0&authid=0": {
-  "fail": 0
+  "fail": 1
  },
  "http://112.123.243.37:50085/tsfile/live/0009_1.m3u8?key=txiptv&playlive=0&authid=0": {
-  "fail": 0
+  "fail": 1
  },
  "http://sagrad.org:8181/3m1080p/cctv8.m3u8": {
   "fail": 0
@@ -5169,7 +5169,7 @@
   "fail": 0
  },
  "http://112.123.243.37:50085/tsfile/live/0011_1.m3u8?key=txiptv&playlive=0&authid=0": {
-  "fail": 0
+  "fail": 1
  },
  "http://112.123.243.37:50085/tsfile/live/0012_1.m3u8?key=txiptv&playlive=0&authid=0": {
   "fail": 0
@@ -5181,7 +5181,7 @@
   "fail": 0
  },
  "http://112.123.243.37:50085/tsfile/live/0013_1.m3u8?key=txiptv&playlive=0&authid=0": {
-  "fail": 0
+  "fail": 1
  },
  "http://58.54.146.106:85/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0": {
   "fail": 0
@@ -6477,7 +6477,7 @@
   "fail": 0
  },
  "http://222.169.85.8:9901/tsfile/live/0112_1.m3u8": {
-  "fail": 0
+  "fail": 1
  },
  "http://101.66.199.139:9901/tsfile/live/0130_1.m3u8?key=txiptv&playlive=0&authid=0": {
   "fail": 0
@@ -6771,10 +6771,10 @@
   "fail": 0
  },
  "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_QINGHAI/G_QINGHAI.m3u8": {
-  "fail": 1
+  "fail": 0
  },
  "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HEILONGJIANG-HQ/G_HEILONGJIANG-HQ.m3u8": {
-  "fail": 1
+  "fail": 0
  },
  "http://120.40.39.246:352/newlive/live/hls/29/live.m3u8": {
   "fail": 0
@@ -8316,7 +8316,7 @@
   "fail": 0
  },
  "http://116.77.33.98:44330/tsfile/live/0121_1.m3u8?key=txiptv&playlive=0&authid=0": {
-  "fail": 1
+  "fail": 0
  },
  "http://101.66.194.151:9901/tsfile/live/0142_1.m3u8?key=txiptv&playlive=0&authid=0": {
   "fail": 0
@@ -8352,7 +8352,7 @@
   "fail": 0
  },
  "http://222.169.85.8:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0": {
-  "fail": 0
+  "fail": 1
  },
  "http://112.99.193.34:9901/tsfile/live/1022_1.m3u8?key=txiptv&playlive=1&authid=0": {
   "fail": 0
@@ -8808,7 +8808,7 @@
   "fail": 1
  },
  "http://116.77.33.98:44330/tsfile/live/0016_1.m3u8?key=txiptv&playlive=0&authid=0": {
-  "fail": 2
+  "fail": 0
  },
  "http://45.192.97.170:8880/play/1661.m3u8": {
   "fail": 0
@@ -8817,7 +8817,7 @@
   "fail": 0
  },
  "http://124.228.160.215:9901/tsfile/live/0137_1.m3u8?key=txiptv&playlive=1&authid=0": {
-  "fail": 1
+  "fail": 2
  },
  "http://45.192.97.170:8880/play/265904.m3u8": {
   "fail": 0
@@ -8832,7 +8832,7 @@
   "fail": 1
  },
  "http://124.228.160.215:9901/tsfile/live/1005_1.m3u8?key=txiptv&playlive=1&authid=0": {
-  "fail": 1
+  "fail": 2
  },
  "http://107.150.60.122/live/dfwshd.m3u8": {
   "fail": 0
@@ -8955,7 +8955,7 @@
   "fail": 1
  },
  "http://124.228.160.215:9901/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0": {
-  "fail": 1
+  "fail": 2
  },
  "http://45.192.97.170:8880/play/1594.m3u8": {
   "fail": 0
@@ -9063,7 +9063,7 @@
   "fail": 1
  },
  "http://124.228.160.215:9901/tsfile/live/0126_1.m3u8?key=txiptv&playlive=1&authid=0": {
-  "fail": 1
+  "fail": 2
  },
  "http://45.192.97.170:8880/play/98365.m3u8": {
   "fail": 0
@@ -9138,7 +9138,7 @@
   "fail": 1
  },
  "http://45.192.97.170:8880/play/265898.m3u8": {
-  "fail": 1
+  "fail": 0
  },
  "http://45.192.97.170:8880/play/1687.m3u8": {
   "fail": 0
@@ -9303,7 +9303,7 @@
   "fail": 0
  },
  "http://125.42.150.191:9901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0": {
-  "fail": 1
+  "fail": 0
  },
  "http://124.228.160.215:9901/tsfile/live/0018_1.m3u8?key=txiptv&playlive=1&authid=0": {
   "fail": 0
@@ -9327,7 +9327,7 @@
   "fail": 0
  },
  "http://125.42.150.191:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0": {
-  "fail": 1
+  "fail": 0
  },
  "http://59.39.89.130:60901/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0": {
   "fail": 0
@@ -9336,7 +9336,7 @@
   "fail": 0
  },
  "http://112.123.243.37:50085/tsfile/live/0005_1.m3u8?key=txiptv&playlive=0&authid=0": {
-  "fail": 0
+  "fail": 1
  },
  "http://114.241.110.52:85/tsfile/live/5/1005_1.m3u8?key=txiptv": {
   "fail": 0
@@ -9372,7 +9372,7 @@
   "fail": 0
  },
  "http://125.42.150.191:9901/tsfile/live/1005_1.m3u8?key=txiptv&playlive=1&authid=0": {
-  "fail": 1
+  "fail": 0
  },
  "http://114.241.110.52:85/tsfile/live/10/1010_1.m3u8?key=txiptv": {
   "fail": 0
@@ -9384,7 +9384,7 @@
   "fail": 0
  },
  "http://116.77.33.98:44330/tsfile/live/0011_1.m3u8?key=txiptv&playlive=0&authid=0": {
-  "fail": 1
+  "fail": 0
  },
  "http://114.241.110.52:85/tsfile/live/11/1011_1.m3u8?key=txiptv": {
   "fail": 0
@@ -9453,7 +9453,7 @@
   "fail": 0
  },
  "http://120.238.84.45:9901/tsfile/live/1071_1.m3u8?key=txiptv&playlive=1&authid=0": {
-  "fail": 0
+  "fail": 1
  },
  "http://119.62.24.75:50085/tsfile/live/1001_1.m3u8?key=txiptv&playlive=0&authid=0": {
   "fail": 0
@@ -9468,7 +9468,7 @@
   "fail": 0
  },
  "http://124.228.160.215:9901/tsfile/live/0138_1.m3u8?key=txiptv&playlive=1&authid=0": {
-  "fail": 1
+  "fail": 2
  },
  "http://45.192.97.170:8880/play/1598.m3u8": {
   "fail": 0
@@ -9477,7 +9477,7 @@
   "fail": 0
  },
  "http://107.150.60.122/live/hewshd.m3u8": {
-  "fail": 1
+  "fail": 2
  },
  "http://114.241.110.52:85/tsfile/live/34/1034_1.m3u8?key=txiptv": {
   "fail": 0
@@ -9489,10 +9489,10 @@
   "fail": 0
  },
  "http://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=0600863fe3ef12574efff8d2e82e38d4&wsTime=1797537801": {
-  "fail": 1
+  "fail": 2
  },
  "http://113.96.132.24/tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=9c856350ae45cbe92909fc36a91cfa4f&wsTime=1797537997&wsSession=b426b3b83725a1a2e94ac75a-179752359756124&wsIPSercert=f1ed5e80c31ab65580d88c6bbb451005&wsBindIP=2&wsserid=1168295647829026346": {
-  "fail": 1
+  "fail": 2
  },
  "https://ali-xwl.cztv.com/live/channel01720Pnew.m3u8": {
   "fail": 0
@@ -9549,6 +9549,6 @@
   "fail": 0
  },
  "http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk3NTUyMDQ2JnV1aWQ9MWUyNGM4YTQ0NzJmNDNjN2E0ZDlkMTEwNzU1OThmMTYmcz1hM2UzZjRmZWQ1YTEzMDgyZWI0ZjIxOTBkMzIzNDJhZiZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/JYKTMPP360.m3u8": {
-  "fail": 1
+  "fail": 2
  }
 }
