@@ -171,7 +171,7 @@
   "fail": 0
  },
  "http://36.136.38.87:9901/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0": {
-  "fail": 1
+  "fail": 0
  },
  "http://153.0.171.163:9901/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0": {
   "fail": 0
@@ -3147,7 +3147,7 @@
   "fail": 0
  },
  "http://107.150.60.122/live/hljwshd.m3u8": {
-  "fail": 0
+  "fail": 1
  },
  "http://124.228.160.40:9901/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0": {
   "fail": 1
@@ -4161,7 +4161,7 @@
   "fail": 0
  },
  "http://112.123.243.37:50085/tsfile/live/0014_1.m3u8?key=txiptv&playlive=0&authid=0": {
-  "fail": 1
+  "fail": 0
  },
  "http://101.66.194.29:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=0&authid=0": {
   "fail": 0
@@ -4353,7 +4353,7 @@
   "fail": 0
  },
  "http://112.123.243.37:50085/tsfile/live/0010_1.m3u8?key=txiptv&playlive=0&authid=0": {
-  "fail": 1
+  "fail": 0
  },
  "http://123.160.173.129:85/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0": {
   "fail": 2
@@ -5151,7 +5151,7 @@
   "fail": 1
  },
  "http://112.123.243.37:50085/tsfile/live/0009_1.m3u8?key=txiptv&playlive=0&authid=0": {
-  "fail": 1
+  "fail": 0
  },
  "http://sagrad.org:8181/3m1080p/cctv8.m3u8": {
   "fail": 0
@@ -9108,7 +9108,7 @@
   "fail": 1
  },
  "http://45.192.97.170:8880/play/1570.m3u8": {
-  "fail": 1
+  "fail": 0
  },
  "http://45.192.97.170:8880/play/1571.m3u8": {
   "fail": 0
@@ -9477,7 +9477,7 @@
   "fail": 0
  },
  "http://107.150.60.122/live/hewshd.m3u8": {
-  "fail": 3
+  "fail": 4
  },
  "http://114.241.110.52:85/tsfile/live/34/1034_1.m3u8?key=txiptv": {
   "fail": 0
@@ -9651,6 +9651,60 @@
   "fail": 0
  },
  "http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk3NzI0ODQ1JnV1aWQ9ZGEyYWZlYzk0MWVmNDYxNmFmMjI4ZGZjMmMxZWFlZGUmcz0wYWEwMzhlOTg0OWY2NDZjN2E3ZTJjYzI4ZjBjZmFiYiZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/JYKTMPP360.m3u8": {
+  "fail": 1
+ },
+ "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv8k": {
+  "fail": 0
+ },
+ "http://120.238.84.45:9901/tsfile/live/1031_1.m3u8?key=txiptv&playlive=1&authid=0": {
+  "fail": 0
+ },
+ "http://107.150.60.122/live/cctv164k.m3u8": {
+  "fail": 0
+ },
+ "http://45.192.97.170:8880/play/1555.m3u8": {
+  "fail": 0
+ },
+ "https://newcntv.qcloudcdn.com/asp/hls/main/0303000a/3/default/5f03d9f1684241f696b25a19ffc44145/main.m3u8": {
+  "fail": 0
+ },
+ "http://45.192.97.170:8880/play/265883.m3u8": {
+  "fail": 0
+ },
+ "http://173.208.212.130:8181/1080p/sxwshd.m3u8": {
+  "fail": 0
+ },
+ "http://222.89.19.120:808/hls/56/index.m3u8": {
+  "fail": 1
+ },
+ "http://stream2.jlntv.cn/jlyb/sd/live.m3u8": {
+  "fail": 0
+ },
+ "http://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=3e2f37cfc4f5331f9d1dd1a0dc4bcfe7&wsTime=1797797002": {
+  "fail": 1
+ },
+ "http://113.96.132.22/tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=5ead267b46e2d41c2fc2fbe8b56724d1&wsTime=1797797321&wsSession=dd38bbdd272c0a95a7abed74-179778292247770&wsIPSercert=f1ed5e80c31ab65580d88c6bbb451005&wsBindIP=2&wsserid=1168295652905245675": {
+  "fail": 1
+ },
+ "http://45.192.97.170:8880/play/265902.m3u8": {
+  "fail": 0
+ },
+ "http://222.89.19.120:808/hls/57/index.m3u8": {
+  "fail": 1
+ },
+ "http://124.228.160.215:9901/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0": {
+  "fail": 0
+ },
+ "http://114.241.110.52:85/tsfile/live/31/1031_1.m3u8?key=txiptv": {
+  "fail": 0
+ },
+ "http://60.13.52.236:65500/newlive/live/hls/29/live.m3u8": {
+  "fail": 0
+ },
+ "http://stream.snrtv.com/sxbc-star-sCEGPW.m3u8": {
+  "fail": 1
+ },
+ "http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk3ODExMjQ4JnV1aWQ9OWQ2YzZkZDY2NjczNGZmZWJkNDFhYjI1YTgzNTEwZWImcz05ZGM1MTZiOGFkNmQ2NDBhZDdjYjI3OTY2NTE4NTMyOCZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/JYKTMPP360.m3u8": {
   "fail": 1
  }
 }
